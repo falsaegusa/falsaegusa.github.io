@@ -23,10 +23,12 @@ export function About() {
           </Reveal>
           <Reveal delay={0.15}>
             <p className="mt-4 text-lg leading-relaxed text-slate-600 dark:text-slate-300">
-              Most of my day is spent on real production software — multi-tenant
-              SaaS, client platforms and the tooling around them. I move fast but
-              keep diffs small and honest, and I sweat the details in the parts
-              users touch.
+              {profile.intro2}
+            </p>
+          </Reveal>
+          <Reveal delay={0.2}>
+            <p className="mt-4 text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+              {profile.intro3}
             </p>
           </Reveal>
         </div>

@@ -11,6 +11,10 @@ export const profile = {
   tagline: 'I build web apps top to bottom — from the database to the pixel.',
   intro:
     "I'm a 21-year-old full-stack developer who ships production web applications end to end: React and TypeScript on the front, Laravel and PHP on the back, and everything in between. I care about clean architecture, small honest diffs, and interfaces people actually enjoy using.",
+  intro2:
+    "I live on the terminal — every machine I own runs Arch Linux — and I develop AI-first, pairing with coding agents to move faster without letting quality slip. I treat AI as a power tool: great leverage in the hands of someone who knows exactly what they want the code to do.",
+  intro3:
+    "Off the clock I run my own home lab: a self-hosted Linux server where I stand up dev environments, host tooling, and keep AI agents running on hardware I control end to end. If it plugs in, I'd rather own the whole stack.",
   location: 'Philippines',
   // Public-facing links. LinkedIn is a placeholder — swap in your real URL.
   links: {
@@ -101,7 +105,11 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     label: 'Tooling & Ops',
-    skills: ['Git', 'GitHub Actions', 'Docker', 'Linux', 'CI/CD', 'ESLint / Prettier'],
+    skills: ['Arch Linux', 'Self-hosting / Home lab', 'Git', 'GitHub Actions', 'Docker', 'CI/CD', 'Bash'],
+  },
+  {
+    label: 'AI-Augmented Dev',
+    skills: ['Claude Code', 'AI pair-programming', 'Agentic workflows', 'Prompt engineering', 'LLM tooling'],
   },
 ]
 
