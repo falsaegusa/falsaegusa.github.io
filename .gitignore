@@ -4,6 +4,10 @@ dist-ssr
 *.local
 *.tsbuildinfo
 
+# Kept untracked until the gh token has `workflow` scope (see README).
+# To enable push-to-deploy: `gh auth refresh -s workflow` then `git add -f .github/`
+.github/workflows/deploy.yml
+
 # Editor
 .vscode/*
 !.vscode/extensions.json
